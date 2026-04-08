@@ -1,0 +1,10 @@
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\obj\Debug\FileExplorerClean.csproj.AssemblyReference.cache
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\obj\Debug\FileExploreApp.MainForm.resources
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\obj\Debug\FileExplorerClean.Properties.Resources.resources
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\obj\Debug\FileExplorerClean.csproj.GenerateResource.cache
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\obj\Debug\FileExplorerClean.csproj.CoreCompileInputs.cache
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\bin\Debug\FileExplorerClean.exe.config
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\bin\Debug\FileExplorerClean.exe
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\bin\Debug\FileExplorerClean.pdb
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\obj\Debug\FileExplorerClean.exe
+C:\Users\artem\OneDrive\Desktop\FileExplorerClean\FileExplorerClean\FileExplorerClean\obj\Debug\FileExplorerClean.pdb
