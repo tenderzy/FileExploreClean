@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\artem\\OneDrive\\Desktop\\FileExplorerClean\\FileExplorerClean\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3102A207-2B06-413C-B09E-A6378E1C0D46}|FileExplorerClean\\FileExplorerClean.csproj|c:\\users\\artem\\onedrive\\desktop\\fileexplorerclean\\fileexplorerclean\\fileexplorerclean\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3102A207-2B06-413C-B09E-A6378E1C0D46}|FileExplorerClean\\FileExplorerClean.csproj|solutionrelative:fileexplorerclean\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3102A207-2B06-413C-B09E-A6378E1C0D46}|FileExplorerClean\\FileExplorerClean.csproj|c:\\users\\artem\\onedrive\\desktop\\fileexplorerclean\\fileexplorerclean\\fileexplorerclean\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{3102A207-2B06-413C-B09E-A6378E1C0D46}|FileExplorerClean\\FileExplorerClean.csproj|solutionrelative:fileexplorerclean\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
@@ -19,6 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "FileManager.cs",
+              "DocumentMoniker": "C:\\Users\\artem\\OneDrive\\Desktop\\FileExplorerClean\\FileExplorerClean\\FileExplorerClean\\FileManager.cs",
+              "RelativeDocumentMoniker": "FileExplorerClean\\FileManager.cs",
+              "ToolTip": "C:\\Users\\artem\\OneDrive\\Desktop\\FileExplorerClean\\FileExplorerClean\\FileExplorerClean\\FileManager.cs",
+              "RelativeToolTip": "FileExplorerClean\\FileManager.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAowJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:14:14.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\artem\\OneDrive\\Desktop\\FileExplorerClean\\FileExplorerClean\\FileExplorerClean\\Form1.cs",
               "RelativeDocumentMoniker": "FileExplorerClean\\Form1.cs",
